@@ -1,10 +1,10 @@
-This is the GitHub repository for the R/Medicine 2026 pre-conference workshop R/Medicine 101: Intro to R for Clinical Data. The course website can be found here: https://hannar1.quarto.pub/rmedicine-101-intro-to-r-for-clinical-data/
+This is the GitHub repository for the {Name of Conference} workshop {Name of Workshop}. The course website can be found here: {link to workshop website, published from GitHub Pages or Posit Connect Cloud}
 
 ## About the instructors
 
-**Rich Hanna, MS** (he/him) is a the Data Science Manager of the Cell and Gene Therapy Informatics Team at the Children’s Hospital of Philadelphia. He develops software tools and data-driven solutions to support cell therapy research and enhance patient care in pediatric medicine. Rich has a background in biomedical and mechanical engineering and specializes in automating clinical research workflows through advanced analytics and machine learning. He is passionate about leveraging data science to streamline healthcare operations and improve patient outcomes.
+**Nicole Harty, MPH** (she/her) is a public sector leader in public health informatics and grants management with expertise in project management, program evaluation, epidemiology, and program planning. Her success in delivering collaborative projects comes from her ability to simultaneously understand the details necessary for implementation and see big picture strategy. Nicole is skilled at making data relevant and actionable for community members and policy-makers alike. When she is not using data to advance health equity, she is paddling whitewater rapids or skiing in the forests of her Colorado backyard.
 
-**Ezra Porter, MS** (he/him) is a lead Data Scientist on the Cell and Gene Therapy Informatics team at the Children's Hospital of Philadelphia. His background is in statistics, but his work spans model development to application design.
+**{Presenter 2}** ({pronouns}) is a {short bio}.
 
 ## License
 

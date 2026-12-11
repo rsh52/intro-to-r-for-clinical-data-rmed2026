@@ -1,0 +1,36 @@
+---
+title: "Resources"
+---
+
+## Useful Links
+
+* R for Data Science (Functions): [r4ds.hadley.nz/functions.html](https://r4ds.hadley.nz/functions.html)
+
+* Quarto documentation (parameters): [quarto.org/docs/computations/parameters.html](https://quarto.org/docs/computations/parameters.html)
+
+* Quarto documentation (conditional content): [quarto.org/docs/authoring/conditional.html](https://quarto.org/docs/authoring/conditional.html)
+
+* Data science resources: [nrennie.rbind.io/data-science-resources](https://nrennie.rbind.io/data-science-resources/)
+
+* [R for Data Science](https://r4ds.hadley.nz/) (by Hadley Wickham and Garrett Grolemund)  
+
+* [Quarto](https://quarto.org/)  
+
+* [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/) (by Claus Wilke)  
+
+* [RStudio Cheatsheets](https://rstudio.com/resources/cheatsheets/)
+
+
+## Questions
+
+**{Question 1}**
+
+{Narrative answer}
+
+```{r}
+#| eval: false
+#| echo: true
+
+# insert code to demonstrate the answer in this code chunk
+```
+

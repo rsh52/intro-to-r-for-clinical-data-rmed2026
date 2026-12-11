@@ -1,0 +1,77 @@
+## Metadata: YAML Header
+
+**"Yet Another Markup Language" or "YAML Ain't Markup Language"**  
+
+Use YAML to avoid manually typing out all the options, every time when rendering via the CLI:  
+
+``` {.yaml code-line-numbers="|3|5-6|7-8|9-11|12-14|18|22-26"}
+
+#| code-overflow: scroll
+---
+title: "Healthcare-Associated Infections (HAI) Annual Report"     
+date: today                                                       # Set date dynamically, format it  
+date-format: "MMMM YYYY"                                          
+toc: true                                                         # Create a table of contents 
+toc-depth: 2
+execute:                                                          # Decide if you want code to show in output 
+  echo: false
+  warning: false
+crossref:                                                         # Change default formatting of table headers  
+  tbl-title: "**Table**" # Changes prefix to bold
+  title-delim: "**:**"
+format: 
+  html:
+    code-fold: true 
+    brand: _brand.yml                                             # Use branding so output aligns with communications standards
+    embed-resources: true
+  docx: default
+  typst: default
+params:                                                           # Set parameters for each rendering  
+  current_year: "2025"
+  comparison_year: "2024"
+  report_year: "2026"
+  download_year: "2026"
+---
+```
+  
+## Code: Executed via knitr or jupyter  
+
+````{.qmd  code-line-numbers="|1|2|3|5-15"}
+```{r}                                                   # create code chunk, specify language    
+#| label: setup                                          # give the code chunk a name, must be unique
+#| output: false                                         # specify execution behavior specific to the code chunk, override document defaults
+
+#load libraries                                          # write R code in chunk just like in R Markdown, just like R script
+library(flextable)
+library(googlesheets4)
+library(dplyr)
+library(glue)
+library(lubridate)
+library(purrr)
+
+# Load functions
+source("../Annual-HAI-Report/functions/flextable_function.R")
+source("../Annual-HAI-Report/functions/tbl_narrative_function.R")
+```
+````
+
+## Code: Executed via knitr or jupyter  
+
+````{.qmd  code-line-numbers="|2|5-8|9-14"}
+```{{r}}
+#| label: tbl-agg-CAUTI                                         # start label with "tbl" to denote it's a table ("fig" for figure)
+#| eval: false 
+#| output: false 
+#| tbl-cap: !expr glue("**Catheter-associated urinary tract     # give your table a name, can use markdown syntax for formatting
+infections in health care facilities by facility or unit type  
+— Colorado, Jan. 1 - Dec. 31, {params$current_year}**")
+
+create_hai_summary_table(                                       # create your table (this uses custom function)   
+  df = agg_CAUTI, 
+  comp_year = comparison_year,
+  denom_type = "catheter-days",
+  suppress_num = 50
+)
+
+```
+````

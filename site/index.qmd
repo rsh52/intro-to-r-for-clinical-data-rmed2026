@@ -1,16 +1,13 @@
 ---
-title: "R/Medicine 101: Intro to R for Clinical Data"
-description: A gentle introduction to data science for healthcare professionals and clinical researchers.
+title: "{Name of Workshop}"
+description: "{brief description}"
 author:
-  - name: Rich Hanna
-    url: https://www.linkedin.com/in/richard-hanna-ms-0164162a/
-    affiliation: Children's Hospital of Philadelphia
-  - name: Ezra Porter
-    url: https://www.linkedin.com/in/ezraporter/
-    affiliation: Children's Hospital of Philadelphia
+  - name: Nicole Harty, MPH
+    url: https://www.linkedin.com/in/nicoleharty/
+    affiliation: Nicole Harty Consulting, LLC; WE Public Health; Colorado Department of Public Health and Environment
 format: 
   html:
-    theme: flatly
+    theme: journal
 editor: visual
 ---
 
@@ -20,56 +17,44 @@ knitr::opts_chunk$set(echo = FALSE)
 
 ## Welcome!
 
-This is the website for the R/Medicine 2026 pre-conference short course *Introduction to R for Clinical Data*.
+This is the website for the {Conference Name} *{Workshop Name}*.
 
-You'll learn about [Quarto](https://quarto.org/), a framework for reproducible data science, and how to perform essential data science tasks such as data import, visualization, transformation, and communication.
+You'll learn about .....
 
 For the best experience, we suggest the following (none of the below are absolutely necessary!):
 
--   If available to you, use two monitors (or another two-screen setup such as a laptop and a tablet or two laptops).
--   To avoid issues caused by overzealous firewalls, you may want to connect from a personal (not work-issued) device using a non-work wireless network.
--   Please use a recent version of macOS or Windows - we have had issues with Linux.
--   We highly recommend you use the Google Chrome browser to access the RStudio Server training environment.
+- If available to you, use two monitors (or another two-screen setup such as a laptop and a tablet or two laptops).
+- To avoid issues caused by overzealous firewalls, you may want to connect from a personal (not work-issued) device using a non-work wireless network.
+- Please use a recent version of macOS or Windows - we have had issues with Linux.
+- We highly recommend you use the Google Chrome browser to access the RStudio Server training environment.
 
-The entire course will be recorded and made available to registered R/Medicine 2026 conference participants for replay. To protect the privacy of participants, no breakouts, video feeds, or chats will be recorded. We also request that you refrain from recording or screen-grabbing any part of the course.
+{Sample language about recording and course content availability} *The entire course will be recorded and made available to registered R/Medicine 2026 conference participants for replay. To protect the privacy of participants, no breakouts, video feeds, or chats will be recorded. We also request that you refrain from recording or screen-grabbing any part of the course.*
 
 ## Pre-work
 
 ### Essential
 
--   Install the latest version of [Zoom](https://zoom.us/download).
--   Install the latest version of [Google Chrome](https://www.google.com/chrome/).
--   We may need to use Posit Cloud as a backup training environment. Please sign up for a free account [here](https://posit.cloud/).
--   We want to provide a welcoming and supportive learning environment for everyone. To help us do so, please take a look at our [code of conduct](https://events.linuxfoundation.org/r-medicine/attend/code-of-conduct/).
+- Install the latest version of [Zoom](https://zoom.us/download).
+- Install the latest version of [Google Chrome](https://www.google.com/chrome/).
+- We may need to use Posit Cloud as a backup training environment. Please sign up for a free account [here](https://posit.cloud/).
+- We want to provide a welcoming and supportive learning environment for everyone. To help us do so, please take a look at our [code of conduct](https://events.linuxfoundation.org/r-medicine/attend/code-of-conduct/).
 
 ### Optional (but highly recommended)
 
--   Install [R](https://cloud.r-project.org/) and [RStudio Desktop](https://rstudio.com/products/rstudio/download/) on your computer. We made videos with step by step instructions for installing these on macOS ([here](https://www.youtube.com/watch?v=GM88tYlEy_g)) or Windows ([here](https://www.youtube.com/watch?v=JRKmZK5-6aE)).
--   You may wish to download and/or print a copy of the course slides. PowerPoint slide decks are available [here](https://github.com/rsh52/intro-to-r-for-clinical-data-rmed2026/tree/main/slides).
+- Install [R](https://cloud.r-project.org/) and [RStudio Desktop](https://rstudio.com/products/rstudio/download/) on your computer. We made videos with step by step instructions for installing these on macOS ([here](https://www.youtube.com/watch?v=GM88tYlEy_g)) or Windows ([here](https://www.youtube.com/watch?v=JRKmZK5-6aE)).
+- You may wish to download and/or print a copy of the course slides. PowerPoint slide decks are available [here](https://github.com/rsh52/intro-to-r-for-clinical-data-rmed2026/tree/main/slides).
 
 ## After the course
 
-If you would like to practice with the materials from the course, go to the [GitHub repository](https://github.com/rsh52/intro-to-r-for-clinical-data-rmed2026), and click the green button labeled "Code" to download the repository as a .ZIP file.
+If you would like to practice with the materials from the course, go to the [GitHub repository](%7BURL%20to%20this%20workshop%20GitHub%20repository%7D), and click the green button labeled "Code" to download the repository as a .ZIP file.
 
 To install all the packages we used in the training environment, open RStudio and run the following command in the Console:
 
 ```{r, eval = FALSE, echo = TRUE}
 install.packages(c(
-  "tidyverse",
-  "rmarkdown",
-  "shiny",
-  "flexdashboard",
-  "plotly",
-  "DT"
+  # list all packages here in a comma-separated list
 ))
 ```
-
-## Resources
-
--   [R for Data Science](https://r4ds.hadley.nz/) (by Hadley Wickham and Garrett Grolemund)
--   [Quarto](https://quarto.org/)
--   [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/) (by Claus Wilke)
--   [RStudio Cheatsheets](https://rstudio.com/resources/cheatsheets/)
 
 ## License
 
@@ -77,4 +62,4 @@ All of the material in this GitHub repository is copyrighted under the [Creative
 
 ## Acknowledgments {.appendix}
 
-This course draws from various sources, most notably Garrett Grolemund's [Welcome to the Tidyverse](https://github.com/rstudio-education/welcome-to-the-tidyverse) and Greg Wilson's [Teaching Tech Together](http://teachtogether.tech/en/). The course was originally made and still relies on much of the material created by Dr. Stephan Kadauke. This site was built using [Quarto](https://quarto.org/).
+This course draws from various sources, most notably {specific course}. This site was built using [Quarto](https://quarto.org/).

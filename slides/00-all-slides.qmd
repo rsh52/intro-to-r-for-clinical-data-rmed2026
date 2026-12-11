@@ -1,0 +1,36 @@
+---
+title: "{Name of Workshop}"  
+subtitle: "{What is it? Why, who, and how might we use it?<br>![](images/logo-quarto.png){width=5em}}"
+author: "Nicole Harty {Date}<br>{Title}<br>{Organization}"
+logo: "images/logo-quarto.png"
+logo-alt: "Quarto logo"
+format:
+  revealjs: 
+    embed-resources: true
+    width: 1600
+    height: 900  
+    slide-number: true
+    theme: 
+      - solarized
+    logo: images/logo-quarto.png
+    footer: '[https://www.quarto.org](https://www.quarto.org)'
+    highlight-style: a11y
+    transition: fade
+execute:
+  echo: true
+df-print: kable
+---
+
+{{< include 01-intro.qmd >}} 
+
+{{< include 02-bullets-fig-alt-text.qmd >}}
+
+{{< include 03-title-columns.qmd >}}
+
+{{< include 04-multi-image.qmd >}}
+
+{{< include 05-md-tables-tabset.qmd >}}  
+
+{{< include 06-code-walkthrough.qmd >}}
+
+{{< include 07-resources.qmd >}}

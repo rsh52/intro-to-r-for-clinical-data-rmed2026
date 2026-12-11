@@ -1,0 +1,48 @@
+---
+title: "Examples"
+execute: 
+  warning: false
+---
+
+## Data
+
+Load the `gapminder` data:
+
+```{r}
+#| warning: false
+library(gapminder)
+```
+
+## Examples
+
+This section includes code for the examples shown. These may differ slightly from the examples shown in the live demonstration.
+
+### Example 1: Parameterized plots with `ggplot2`
+
+<details>
+<summary>See example</summary>
+
+Let's make a plot of how the life expectancy has changed in Asia over time. We start by filtering the data:
+
+```{r}
+#| message: false
+library(dplyr)
+gapminder_asia <- gapminder |>
+  filter(continent == "Asia")
+```
+
+We then make a plot:
+
+```{r}
+#| message: false
+library(ggplot2)
+ggplot(data = gapminder_asia) +
+  geom_boxplot(
+    mapping = aes(x = factor(year), y = lifeExp)
+  ) +
+  labs(
+    x = NULL,
+    y = "Life Expectancy (years)",
+    title = "Life Expectancy in Asia"
+  )
+```

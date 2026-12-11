@@ -1,65 +1,107 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "Rich Hanna, MS (he/him) is a the Data Science Manager of the Cell and Gene Therapy Informatics Team at the Children’s Hospital of Philadelphia. He develops software tools and data-driven solutions to support cell therapy research and enhance patient care in pediatric medicine. Rich has a background in biomedical and mechanical engineering and specializes in automating clinical research workflows through advanced analytics and machine learning. He is passionate about leveraging data science to streamline healthcare operations and improve patient outcomes.\n\nEzra Porter, MS (he/him) is a lead Data Scientist on the Cell and Gene Therapy Informatics team at the Children’s Hospital of Philadelphia. His background is in statistics, but his work spans model development to application design."
-  },
-  {
-    "objectID": "about.html#about-the-instructors",
-    "href": "about.html#about-the-instructors",
-    "title": "About",
-    "section": "",
-    "text": "Rich Hanna, MS (he/him) is a the Data Science Manager of the Cell and Gene Therapy Informatics Team at the Children’s Hospital of Philadelphia. He develops software tools and data-driven solutions to support cell therapy research and enhance patient care in pediatric medicine. Rich has a background in biomedical and mechanical engineering and specializes in automating clinical research workflows through advanced analytics and machine learning. He is passionate about leveraging data science to streamline healthcare operations and improve patient outcomes.\n\nEzra Porter, MS (he/him) is a lead Data Scientist on the Cell and Gene Therapy Informatics team at the Children’s Hospital of Philadelphia. His background is in statistics, but his work spans model development to application design."
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "R/Medicine 101: Intro to R for Clinical Data",
+    "title": "{Name of Workshop}",
     "section": "",
-    "text": "This is the website for the R/Medicine 2026 pre-conference short course Introduction to R for Clinical Data.\nYou’ll learn about Quarto, a framework for reproducible data science, and how to perform essential data science tasks such as data import, visualization, transformation, and communication.\nFor the best experience, we suggest the following (none of the below are absolutely necessary!):\n\nIf available to you, use two monitors (or another two-screen setup such as a laptop and a tablet or two laptops).\nTo avoid issues caused by overzealous firewalls, you may want to connect from a personal (not work-issued) device using a non-work wireless network.\nPlease use a recent version of macOS or Windows - we have had issues with Linux.\nWe highly recommend you use the Google Chrome browser to access the RStudio Server training environment.\n\nThe entire course will be recorded and made available to registered R/Medicine 2026 conference participants for replay. To protect the privacy of participants, no breakouts, video feeds, or chats will be recorded. We also request that you refrain from recording or screen-grabbing any part of the course."
+    "text": "This is the website for the {Conference Name} {Workshop Name}.\nYou’ll learn about …..\nFor the best experience, we suggest the following (none of the below are absolutely necessary!):\n\nIf available to you, use two monitors (or another two-screen setup such as a laptop and a tablet or two laptops).\nTo avoid issues caused by overzealous firewalls, you may want to connect from a personal (not work-issued) device using a non-work wireless network.\nPlease use a recent version of macOS or Windows - we have had issues with Linux.\nWe highly recommend you use the Google Chrome browser to access the RStudio Server training environment.\n\n{Sample language about recording and course content availability} The entire course will be recorded and made available to registered R/Medicine 2026 conference participants for replay. To protect the privacy of participants, no breakouts, video feeds, or chats will be recorded. We also request that you refrain from recording or screen-grabbing any part of the course."
   },
   {
     "objectID": "index.html#welcome",
     "href": "index.html#welcome",
-    "title": "R/Medicine 101: Intro to R for Clinical Data",
+    "title": "{Name of Workshop}",
     "section": "",
-    "text": "This is the website for the R/Medicine 2026 pre-conference short course Introduction to R for Clinical Data.\nYou’ll learn about Quarto, a framework for reproducible data science, and how to perform essential data science tasks such as data import, visualization, transformation, and communication.\nFor the best experience, we suggest the following (none of the below are absolutely necessary!):\n\nIf available to you, use two monitors (or another two-screen setup such as a laptop and a tablet or two laptops).\nTo avoid issues caused by overzealous firewalls, you may want to connect from a personal (not work-issued) device using a non-work wireless network.\nPlease use a recent version of macOS or Windows - we have had issues with Linux.\nWe highly recommend you use the Google Chrome browser to access the RStudio Server training environment.\n\nThe entire course will be recorded and made available to registered R/Medicine 2026 conference participants for replay. To protect the privacy of participants, no breakouts, video feeds, or chats will be recorded. We also request that you refrain from recording or screen-grabbing any part of the course."
+    "text": "This is the website for the {Conference Name} {Workshop Name}.\nYou’ll learn about …..\nFor the best experience, we suggest the following (none of the below are absolutely necessary!):\n\nIf available to you, use two monitors (or another two-screen setup such as a laptop and a tablet or two laptops).\nTo avoid issues caused by overzealous firewalls, you may want to connect from a personal (not work-issued) device using a non-work wireless network.\nPlease use a recent version of macOS or Windows - we have had issues with Linux.\nWe highly recommend you use the Google Chrome browser to access the RStudio Server training environment.\n\n{Sample language about recording and course content availability} The entire course will be recorded and made available to registered R/Medicine 2026 conference participants for replay. To protect the privacy of participants, no breakouts, video feeds, or chats will be recorded. We also request that you refrain from recording or screen-grabbing any part of the course."
   },
   {
     "objectID": "index.html#pre-work",
     "href": "index.html#pre-work",
-    "title": "R/Medicine 101: Intro to R for Clinical Data",
+    "title": "{Name of Workshop}",
     "section": "Pre-work",
     "text": "Pre-work\n\nEssential\n\nInstall the latest version of Zoom.\nInstall the latest version of Google Chrome.\nWe may need to use Posit Cloud as a backup training environment. Please sign up for a free account here.\nWe want to provide a welcoming and supportive learning environment for everyone. To help us do so, please take a look at our code of conduct.\n\n\n\nOptional (but highly recommended)\n\nInstall R and RStudio Desktop on your computer. We made videos with step by step instructions for installing these on macOS (here) or Windows (here).\nYou may wish to download and/or print a copy of the course slides. PowerPoint slide decks are available here."
   },
   {
     "objectID": "index.html#after-the-course",
     "href": "index.html#after-the-course",
-    "title": "R/Medicine 101: Intro to R for Clinical Data",
+    "title": "{Name of Workshop}",
     "section": "After the course",
-    "text": "After the course\nIf you would like to practice with the materials from the course, go to the GitHub repository, and click the green button labeled “Code” to download the repository as a .ZIP file.\nTo install all the packages we used in the training environment, open RStudio and run the following command in the Console:\n\ninstall.packages(c(\n  \"tidyverse\",\n  \"rmarkdown\",\n  \"shiny\",\n  \"flexdashboard\",\n  \"plotly\",\n  \"DT\"\n))"
-  },
-  {
-    "objectID": "index.html#resources",
-    "href": "index.html#resources",
-    "title": "R/Medicine 101: Intro to R for Clinical Data",
-    "section": "Resources",
-    "text": "Resources\n\nR for Data Science (by Hadley Wickham and Garrett Grolemund)\nQuarto\nFundamentals of Data Visualization (by Claus Wilke)\nRStudio Cheatsheets"
+    "text": "After the course\nIf you would like to practice with the materials from the course, go to the GitHub repository, and click the green button labeled “Code” to download the repository as a .ZIP file.\nTo install all the packages we used in the training environment, open RStudio and run the following command in the Console:\n\ninstall.packages(c(\n  # list all packages here in a comma-separated list\n))"
   },
   {
     "objectID": "index.html#license",
     "href": "index.html#license",
-    "title": "R/Medicine 101: Intro to R for Clinical Data",
+    "title": "{Name of Workshop}",
     "section": "License",
     "text": "License\nAll of the material in this GitHub repository is copyrighted under the Creative Commons BY-SA 4.0 copyright to make the material easy to reuse. We encourage you to reuse it and adapt it for your own teaching as you like!"
   },
   {
     "objectID": "index.html#acknowledgments",
     "href": "index.html#acknowledgments",
-    "title": "R/Medicine 101: Intro to R for Clinical Data",
+    "title": "{Name of Workshop}",
     "section": "Acknowledgments",
-    "text": "Acknowledgments\n\nThis course draws from various sources, most notably Garrett Grolemund’s Welcome to the Tidyverse and Greg Wilson’s Teaching Tech Together. The course was originally made and still relies on much of the material created by Dr. Stephan Kadauke. This site was built using Quarto."
+    "text": "Acknowledgments\n\nThis course draws from various sources, most notably {specific course}. This site was built using Quarto."
+  },
+  {
+    "objectID": "resources.html",
+    "href": "resources.html",
+    "title": "Resources",
+    "section": "",
+    "text": "R for Data Science (Functions): r4ds.hadley.nz/functions.html\nQuarto documentation (parameters): quarto.org/docs/computations/parameters.html\nQuarto documentation (conditional content): quarto.org/docs/authoring/conditional.html\nData science resources: nrennie.rbind.io/data-science-resources\nR for Data Science (by Hadley Wickham and Garrett Grolemund)\nQuarto\nFundamentals of Data Visualization (by Claus Wilke)\nRStudio Cheatsheets"
+  },
+  {
+    "objectID": "resources.html#useful-links",
+    "href": "resources.html#useful-links",
+    "title": "Resources",
+    "section": "",
+    "text": "R for Data Science (Functions): r4ds.hadley.nz/functions.html\nQuarto documentation (parameters): quarto.org/docs/computations/parameters.html\nQuarto documentation (conditional content): quarto.org/docs/authoring/conditional.html\nData science resources: nrennie.rbind.io/data-science-resources\nR for Data Science (by Hadley Wickham and Garrett Grolemund)\nQuarto\nFundamentals of Data Visualization (by Claus Wilke)\nRStudio Cheatsheets"
+  },
+  {
+    "objectID": "resources.html#questions",
+    "href": "resources.html#questions",
+    "title": "Resources",
+    "section": "Questions",
+    "text": "Questions\n{Question 1}\n{Narrative answer}\n\n# insert code to demonstrate the answer in this code chunk"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "Nicole Harty, MPH (she/her) is a the Data Science Manager of the Cell and Gene Therapy Informatics Team at the Children’s Hospital of Philadelphia. He develops software tools and data-driven solutions to support cell therapy research and enhance patient care in pediatric medicine. Rich has a background in biomedical and mechanical engineering and specializes in automating clinical research workflows through advanced analytics and machine learning. He is passionate about leveraging data science to streamline healthcare operations and improve patient outcomes."
+  },
+  {
+    "objectID": "about.html#about-the-instructors",
+    "href": "about.html#about-the-instructors",
+    "title": "About",
+    "section": "",
+    "text": "Nicole Harty, MPH (she/her) is a the Data Science Manager of the Cell and Gene Therapy Informatics Team at the Children’s Hospital of Philadelphia. He develops software tools and data-driven solutions to support cell therapy research and enhance patient care in pediatric medicine. Rich has a background in biomedical and mechanical engineering and specializes in automating clinical research workflows through advanced analytics and machine learning. He is passionate about leveraging data science to streamline healthcare operations and improve patient outcomes."
+  },
+  {
+    "objectID": "slides.html",
+    "href": "slides.html",
+    "title": "Slides",
+    "section": "",
+    "text": "You can also open these slides in a new tab.\nTo save a copy of these slides as a PDF:\n\nClick open these slides in a new tab.\nPress e on your keyboard.\nPrint as a PDF."
+  },
+  {
+    "objectID": "exercises.html",
+    "href": "exercises.html",
+    "title": "Exercises",
+    "section": "",
+    "text": "Load the gapminder data:\n\nlibrary(gapminder)"
+  },
+  {
+    "objectID": "exercises.html#data",
+    "href": "exercises.html#data",
+    "title": "Exercises",
+    "section": "",
+    "text": "Load the gapminder data:\n\nlibrary(gapminder)"
+  },
+  {
+    "objectID": "exercises.html#exercises",
+    "href": "exercises.html#exercises",
+    "title": "Exercises",
+    "section": "Exercises",
+    "text": "Exercises\n\nExercise 1: Parameterized plots with ggplot2\n\nCreate a variable to define a year in the gapminder data that you want to plot.\n\n\n\nSolution\n\n\nchoose_year &lt;- 1952"
   }
 ]

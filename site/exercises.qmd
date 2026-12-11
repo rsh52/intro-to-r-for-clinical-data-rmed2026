@@ -1,0 +1,30 @@
+---
+title: "Exercises"
+execute: 
+  eval: true
+  echo: true
+---
+
+## Data
+
+Load the `gapminder` data:
+
+```{r}
+#| warning: false
+library(gapminder)
+```
+
+## Exercises
+
+### Exercise 1: Parameterized plots with `ggplot2`
+
+1. Create a variable to define a year in the `gapminder` data that you want to plot.
+
+<details>
+<summary>Solution</summary>
+
+```{r}
+choose_year <- 1952
+```
+
+</details>

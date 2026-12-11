@@ -1,0 +1,12 @@
+
+## How I Use Quarto  
+
+::: {.r-stack}
+![](images/quarto-website.png){.fragment .fade-in-then-out fig-alt="Screenshot of my personal website built with Quarto" height="120%" width="80%"}
+
+![](images/quarto-slides.png){.fragment .fade-in-then-out fig-alt="Screenshot of workshop slides built with Quarto and revealjs" height="100%" width="70%"}
+
+![](images/quarto-alzassc.png){.fragment .fade-in-then-out fig-alt="Screenshot of HTML exploratory data analysis report with section headers, floating table f contents, and interactive results table." height="120%" width="80%"}
+
+:::
+

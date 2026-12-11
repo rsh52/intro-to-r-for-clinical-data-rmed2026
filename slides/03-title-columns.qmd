@@ -1,0 +1,32 @@
+# 👀 Example  
+
+## 🧐 Why Quarto? I use R Markdown  
+
+**If it ain't broke, don't fix it. R Markdown will be maintained, but no updates.[(Xie 2022)](https://yihui.org/en/2022/04/quarto-r-markdown/)**
+<br>  
+
+**BUT**  
+
+<br>  
+
+::: columns
+::: {.column width="50%"}
+
+### R Markdown
+
+- Requires R, can't code in any other languages  
+- Uses many individual packages to render complete projects  
+- Grew into a large ecosystem, with varying syntax  
+:::
+
+::: {.column width="50%"}
+
+### Quarto
+
+- Supports multiple programming languages with *exact* same approach and syntax  
+- Built-in accessibility features  
+- Quarto 2.0  
+  - Collaborative editor  
+  - Improved visual editor  
+:::
+:::
